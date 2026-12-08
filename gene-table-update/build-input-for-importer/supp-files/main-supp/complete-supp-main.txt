@@ -34,11 +34,9 @@ entrez_id	symbol	chromosome	cytoband	type	ensembl_gene_id
 100129380	LOC100129380	-	-	protein-coding	
 649201	LOC649201	-	-	protein-coding	
 645587	LINC00614	10	10p12.1	ncRNA	
-400499	LOC400499	16	16p13.13	protein-coding	ENSG00000188897
 100131581	LOC100131581	-	-	protein-coding	
 729722	LOC729722	-	-	protein-coding	
 727961	LOC727961	-	-	protein-coding	
-100287036	LOC100287036	16	16q24.3	protein-coding	
 100129125	LOC100129125	-	-	protein-coding	
 100130778	LOC100130778	-	-	protein-coding	
 100129126	LOC100129126	-	-	protein-coding	
@@ -265,7 +263,6 @@ entrez_id	symbol	chromosome	cytoband	type	ensembl_gene_id
 283357	LOC283357	-	-	protein-coding	
 102725060	LOC102725060	-	-	protein-coding	
 100653061	LOC100653061	-	-	protein-coding	
-730183	LOC730183	16	16p11.2	protein-coding	ENSG00000261840
 100130542	LOC100130542	-	-	protein-coding	
 107984876	LOC107984876	16	16p13.3	protein-coding	
 283516	LOC283516	-	-	protein-coding	
@@ -325,7 +322,6 @@ entrez_id	symbol	chromosome	cytoband	type	ensembl_gene_id
 100289009	LOC100289009	-	-	protein-coding	
 6012	RIEG2	13	13q14	unknown	
 100130463	LOC100130463	-	-	protein-coding	
-728392	LOC728392	17	17p13.2	protein-coding	ENSG00000286190
 646670	LOC646670	-	-	protein-coding	
 100130741	LOC100130741	-	-	protein-coding	
 100131599	LOC100131599	-	-	protein-coding	
@@ -338,7 +334,6 @@ entrez_id	symbol	chromosome	cytoband	type	ensembl_gene_id
 100996709	LOC100996709	17	-	protein-coding	
 653380	LOC653380	-	-	protein-coding	
 100996701	LOC100996701	12	12q24.33	protein-coding	
-728485	LOC728485	19	19q13.12	protein-coding	ENSG00000267260
 644058	LOC644058	-	-	protein-coding	
 100128001	LOC100128001	-	-	protein-coding	
 3262	HPVC1	-	-	ncRNA	
